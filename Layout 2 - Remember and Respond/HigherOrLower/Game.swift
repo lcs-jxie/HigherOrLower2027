@@ -22,4 +22,8 @@ struct Game {
     var hasNextCard: Bool {
         return position + 1 < cards.count
     }
+    // The card that is showing now.
+    var currentCard: Int {
+        return cards[position]
+    }
 }
